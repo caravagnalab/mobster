@@ -21,6 +21,8 @@ jobs:
     env:
       GITHUB_PAT: ${{ github.token }}
       R_LIBS_USER: ${{ github.workspace }}/.ci-library
+      R_USER_CACHE_DIR: /tmp/mobster-ci-cache
+      XDG_CACHE_HOME: /tmp/mobster-ci-cache
     steps:
       - uses: actions/checkout@v4
       - run: Rscript --vanilla .github/ci/run.R restore

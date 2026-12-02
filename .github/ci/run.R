@@ -8,9 +8,6 @@ Sys.setenv(
 )
 
 if (phase %in% c("lock", "restore")) {
-  cache_dir <- file.path(getwd(), ".ci-cache")
-  dir.create(cache_dir, recursive = TRUE, showWarnings = FALSE)
-  Sys.setenv(XDG_CACHE_HOME = cache_dir, R_USER_CACHE_DIR = cache_dir)
   stopifnot(getRversion() == "4.5.0")
   options(repos = c(CRAN = snapshot))
   library_dir <- Sys.getenv("R_LIBS_USER")

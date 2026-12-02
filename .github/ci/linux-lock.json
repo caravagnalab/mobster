@@ -328,6 +328,127 @@
       "sysreqs_packages": {}
     },
     {
+      "ref": "im3sanger/dndscv",
+      "package": "dndscv",
+      "version": "0.0.1.0",
+      "type": "github",
+      "direct": false,
+      "binary": false,
+      "dependencies": ["seqinr", "MASS", "GenomicRanges", "Biostrings", "IRanges", "Rsamtools", "poilog", "plyr", "rtracklayer"],
+      "deps": [
+        {
+          "ref": "seqinr",
+          "type": "Imports",
+          "package": "seqinr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "MASS",
+          "type": "Imports",
+          "package": "MASS",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "GenomicRanges",
+          "type": "Imports",
+          "package": "GenomicRanges",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Biostrings",
+          "type": "Imports",
+          "package": "Biostrings",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "IRanges",
+          "type": "Imports",
+          "package": "IRanges",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "MASS",
+          "type": "Imports",
+          "package": "MASS",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Rsamtools",
+          "type": "Imports",
+          "package": "Rsamtools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "poilog",
+          "type": "Imports",
+          "package": "poilog",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "plyr",
+          "type": "Imports",
+          "package": "plyr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rtracklayer",
+          "type": "Imports",
+          "package": "rtracklayer",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "knitr",
+          "type": "Suggests",
+          "package": "knitr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rmarkdown",
+          "type": "Suggests",
+          "package": "rmarkdown",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "github",
+        "RemoteHost": "api.github.com",
+        "RemoteRepo": "dndscv",
+        "RemoteUsername": "im3sanger",
+        "RemotePkgRef": "im3sanger/dndscv",
+        "RemoteRef": "HEAD",
+        "RemoteSha": "1bd3b1503d9f79b0518bcdadf4034389207a8d48",
+        "GithubRepo": "dndscv",
+        "GithubUsername": "im3sanger",
+        "GithubRef": "HEAD",
+        "GithubSHA1": "1bd3b1503d9f79b0518bcdadf4034389207a8d48"
+      },
+      "sources": ["https://api.github.com/repos/im3sanger/dndscv/zipball/1bd3b1503d9f79b0518bcdadf4034389207a8d48"],
+      "target": "src/contrib/dndscv_0.0.1.0_1bd3b15.tar.gz",
+      "platform": "source",
+      "rversion": "*",
+      "directpkg": false,
+      "license": "GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs": "",
+      "sysreqs_packages": {}
+    },
+    {
       "ref": "caravagn/easypar",
       "package": "easypar",
       "version": "1.0.0",
@@ -449,127 +570,6 @@
       "rversion": "*",
       "directpkg": false,
       "license": "GPL (>= 3)",
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "im3sanger/dndscv",
-      "package": "dndscv",
-      "version": "0.0.1.0",
-      "type": "github",
-      "direct": false,
-      "binary": false,
-      "dependencies": ["seqinr", "MASS", "GenomicRanges", "Biostrings", "IRanges", "Rsamtools", "poilog", "plyr", "rtracklayer"],
-      "deps": [
-        {
-          "ref": "seqinr",
-          "type": "Imports",
-          "package": "seqinr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "MASS",
-          "type": "Imports",
-          "package": "MASS",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "GenomicRanges",
-          "type": "Imports",
-          "package": "GenomicRanges",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "Biostrings",
-          "type": "Imports",
-          "package": "Biostrings",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "IRanges",
-          "type": "Imports",
-          "package": "IRanges",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "MASS",
-          "type": "Imports",
-          "package": "MASS",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "Rsamtools",
-          "type": "Imports",
-          "package": "Rsamtools",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "poilog",
-          "type": "Imports",
-          "package": "poilog",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "plyr",
-          "type": "Imports",
-          "package": "plyr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rtracklayer",
-          "type": "Imports",
-          "package": "rtracklayer",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "knitr",
-          "type": "Suggests",
-          "package": "knitr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "Suggests",
-          "package": "rmarkdown",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": true,
-      "metadata": {
-        "RemoteType": "github",
-        "RemoteHost": "api.github.com",
-        "RemoteRepo": "dndscv",
-        "RemoteUsername": "im3sanger",
-        "RemotePkgRef": "im3sanger/dndscv",
-        "RemoteRef": "HEAD",
-        "RemoteSha": "1bd3b1503d9f79b0518bcdadf4034389207a8d48",
-        "GithubRepo": "dndscv",
-        "GithubUsername": "im3sanger",
-        "GithubRef": "HEAD",
-        "GithubSHA1": "1bd3b1503d9f79b0518bcdadf4034389207a8d48"
-      },
-      "sources": ["https://api.github.com/repos/im3sanger/dndscv/zipball/1bd3b1503d9f79b0518bcdadf4034389207a8d48"],
-      "target": "src/contrib/dndscv_0.0.1.0_1bd3b15.tar.gz",
-      "platform": "source",
-      "rversion": "*",
-      "directpkg": false,
-      "license": "GPL-3",
       "dep_types": ["Depends", "Imports", "LinkingTo"],
       "params": [],
       "install_args": [],
@@ -1074,62 +1074,6 @@
       "dep_types": ["Depends", "Imports", "LinkingTo"],
       "params": [],
       "install_args": [],
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "abind",
-      "package": "abind",
-      "version": "1.4-8",
-      "type": "standard",
-      "direct": false,
-      "binary": false,
-      "dependencies": [],
-      "deps": [
-        {
-          "ref": "methods",
-          "type": "imports",
-          "package": "methods",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "1.5.0"
-        },
-        {
-          "ref": "utils",
-          "type": "imports",
-          "package": "utils",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "abind",
-        "RemoteRef": "abind",
-        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
-        "RemotePkgPlatform": "source",
-        "RemoteSha": "1.4-8"
-      },
-      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/abind_1.4-8.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/abind/abind_1.4-8.tar.gz"],
-      "target": "src/contrib/abind_1.4-8.tar.gz",
-      "platform": "source",
-      "rversion": "*",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "sha256": "264a051b523ceae1795a0879e7768949ea55c586ac8db0adf1f5ebeddd2623e1",
-      "filesize": 21974,
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
       "sysreqs": "",
       "sysreqs_packages": {}
     },
@@ -3479,55 +3423,6 @@
       "license": "GPL (>= 2)",
       "sha256": "27ab23cff7c5c123ffe8a2475b5a3b4d778414a28dde0a59d5cfbbefa08c99fb",
       "filesize": 378895,
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "carData",
-      "package": "carData",
-      "version": "3.0-6",
-      "type": "standard",
-      "direct": false,
-      "binary": false,
-      "dependencies": [],
-      "deps": [
-        {
-          "ref": "car",
-          "type": "suggests",
-          "package": "car",
-          "op": ">=",
-          "version": "3.0-0"
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "3.5.0"
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "carData",
-        "RemoteRef": "carData",
-        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
-        "RemotePkgPlatform": "source",
-        "RemoteSha": "3.0-6"
-      },
-      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/carData_3.0-6.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/carData/carData_3.0-6.tar.gz"],
-      "target": "src/contrib/carData_3.0-6.tar.gz",
-      "platform": "source",
-      "rversion": "*",
-      "directpkg": false,
-      "license": "GPL (>= 2)",
-      "sha256": "b14d5b40b35e5a59c1ec1cdf3cce2cea239b60ff6977a821cca0d6d5b4112551",
-      "filesize": 995588,
       "dep_types": ["Depends", "Imports", "LinkingTo"],
       "params": [],
       "install_args": [],
@@ -29520,585 +29415,6 @@
       "sysreqs_packages": {}
     },
     {
-      "ref": "commonmark",
-      "package": "commonmark",
-      "version": "2.0.0",
-      "type": "standard",
-      "direct": false,
-      "binary": false,
-      "dependencies": [],
-      "deps": [
-        {
-          "ref": "curl",
-          "type": "suggests",
-          "package": "curl",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "testthat",
-          "type": "suggests",
-          "package": "testthat",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "xml2",
-          "type": "suggests",
-          "package": "xml2",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": true,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "commonmark",
-        "RemoteRef": "commonmark",
-        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
-        "RemotePkgPlatform": "source",
-        "RemoteSha": "2.0.0"
-      },
-      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/commonmark_2.0.0.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/commonmark/commonmark_2.0.0.tar.gz"],
-      "target": "src/contrib/commonmark_2.0.0.tar.gz",
-      "platform": "source",
-      "rversion": "*",
-      "directpkg": false,
-      "license": "BSD_2_clause + file LICENSE",
-      "sha256": "7f47d7f9f4ff5d1e2a73a69f6e233d2ddbafae97944ddf664a6000aa94936904",
-      "filesize": 147234,
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "doParallel",
-      "package": "doParallel",
-      "version": "1.0.17",
-      "type": "standard",
-      "direct": false,
-      "binary": false,
-      "dependencies": ["foreach", "iterators"],
-      "deps": [
-        {
-          "ref": "caret",
-          "type": "suggests",
-          "package": "caret",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "compiler",
-          "type": "enhances",
-          "package": "compiler",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "foreach",
-          "type": "depends",
-          "package": "foreach",
-          "op": ">=",
-          "version": "1.2.0"
-        },
-        {
-          "ref": "iterators",
-          "type": "depends",
-          "package": "iterators",
-          "op": ">=",
-          "version": "1.0.0"
-        },
-        {
-          "ref": "mlbench",
-          "type": "suggests",
-          "package": "mlbench",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "parallel",
-          "type": "depends",
-          "package": "parallel",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "2.14.0"
-        },
-        {
-          "ref": "rpart",
-          "type": "suggests",
-          "package": "rpart",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "RUnit",
-          "type": "suggests",
-          "package": "RUnit",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "utils",
-          "type": "depends",
-          "package": "utils",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "doParallel",
-        "RemoteRef": "doParallel",
-        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
-        "RemotePkgPlatform": "source",
-        "RemoteSha": "1.0.17"
-      },
-      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/doParallel_1.0.17.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/doParallel/doParallel_1.0.17.tar.gz"],
-      "target": "src/contrib/doParallel_1.0.17.tar.gz",
-      "platform": "source",
-      "rversion": "*",
-      "directpkg": false,
-      "license": "GPL-2",
-      "sha256": "b96a25ad105a654d70c7b4ca27290dc9967bc47f4668b2763927a886b178abd7",
-      "filesize": 164254,
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "foreach",
-      "package": "foreach",
-      "version": "1.5.2",
-      "type": "standard",
-      "direct": false,
-      "binary": false,
-      "dependencies": ["codetools", "iterators"],
-      "deps": [
-        {
-          "ref": "codetools",
-          "type": "imports",
-          "package": "codetools",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "doMC",
-          "type": "suggests",
-          "package": "doMC",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "doParallel",
-          "type": "suggests",
-          "package": "doParallel",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "iterators",
-          "type": "imports",
-          "package": "iterators",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "knitr",
-          "type": "suggests",
-          "package": "knitr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "2.5.0"
-        },
-        {
-          "ref": "randomForest",
-          "type": "suggests",
-          "package": "randomForest",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "suggests",
-          "package": "rmarkdown",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "testthat",
-          "type": "suggests",
-          "package": "testthat",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "utils",
-          "type": "imports",
-          "package": "utils",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "foreach",
-        "RemoteRef": "foreach",
-        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
-        "RemotePkgPlatform": "source",
-        "RemoteSha": "1.5.2"
-      },
-      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/foreach_1.5.2.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/foreach/foreach_1.5.2.tar.gz"],
-      "target": "src/contrib/foreach_1.5.2.tar.gz",
-      "platform": "source",
-      "rversion": "*",
-      "directpkg": false,
-      "license": "Apache License (== 2.0)",
-      "sha256": "56338d8753f9f68f262cf532fd8a6d0fe25a71a2ff0107f3ce378feb926bafe4",
-      "filesize": 89758,
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "iterators",
-      "package": "iterators",
-      "version": "1.0.14",
-      "type": "standard",
-      "direct": false,
-      "binary": false,
-      "dependencies": [],
-      "deps": [
-        {
-          "ref": "foreach",
-          "type": "suggests",
-          "package": "foreach",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "2.5.0"
-        },
-        {
-          "ref": "RUnit",
-          "type": "suggests",
-          "package": "RUnit",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "utils",
-          "type": "depends",
-          "package": "utils",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "iterators",
-        "RemoteRef": "iterators",
-        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
-        "RemotePkgPlatform": "source",
-        "RemoteSha": "1.0.14"
-      },
-      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/iterators_1.0.14.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/iterators/iterators_1.0.14.tar.gz"],
-      "target": "src/contrib/iterators_1.0.14.tar.gz",
-      "platform": "source",
-      "rversion": "*",
-      "directpkg": false,
-      "license": "Apache License (== 2.0)",
-      "sha256": "cef3075a0930e1408c764e4da56bbadd4f7d14315809df8f38dd51f80ccc677b",
-      "filesize": 300266,
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "litedown",
-      "package": "litedown",
-      "version": "0.10",
-      "type": "standard",
-      "direct": false,
-      "binary": false,
-      "dependencies": ["commonmark", "xfun"],
-      "deps": [
-        {
-          "ref": "commonmark",
-          "type": "imports",
-          "package": "commonmark",
-          "op": ">=",
-          "version": "2.0.0"
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "3.2.0"
-        },
-        {
-          "ref": "rbibutils",
-          "type": "suggests",
-          "package": "rbibutils",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rstudioapi",
-          "type": "suggests",
-          "package": "rstudioapi",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "testit",
-          "type": "suggests",
-          "package": "testit",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "tinyimg",
-          "type": "suggests",
-          "package": "tinyimg",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "tinytex",
-          "type": "suggests",
-          "package": "tinytex",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "utils",
-          "type": "imports",
-          "package": "utils",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "xfun",
-          "type": "imports",
-          "package": "xfun",
-          "op": ">=",
-          "version": "0.55"
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "litedown",
-        "RemoteRef": "litedown",
-        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
-        "RemotePkgPlatform": "source",
-        "RemoteSha": "0.10"
-      },
-      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/litedown_0.10.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/litedown/litedown_0.10.tar.gz"],
-      "target": "src/contrib/litedown_0.10.tar.gz",
-      "platform": "source",
-      "rversion": "*",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "filesize": 302411,
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "markdown",
-      "package": "markdown",
-      "version": "2.0",
-      "type": "standard",
-      "direct": false,
-      "binary": false,
-      "dependencies": ["litedown", "xfun"],
-      "deps": [
-        {
-          "ref": "knitr",
-          "type": "suggests",
-          "package": "knitr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "litedown",
-          "type": "imports",
-          "package": "litedown",
-          "op": ">=",
-          "version": "0.6"
-        },
-        {
-          "ref": "R",
-          "type": "depends",
-          "package": "R",
-          "op": ">=",
-          "version": "2.11.1"
-        },
-        {
-          "ref": "RCurl",
-          "type": "suggests",
-          "package": "RCurl",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "suggests",
-          "package": "rmarkdown",
-          "op": ">=",
-          "version": "2.18"
-        },
-        {
-          "ref": "utils",
-          "type": "imports",
-          "package": "utils",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "xfun",
-          "type": "imports",
-          "package": "xfun",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "yaml",
-          "type": "suggests",
-          "package": "yaml",
-          "op": "",
-          "version": ""
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "markdown",
-        "RemoteRef": "markdown",
-        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
-        "RemotePkgPlatform": "source",
-        "RemoteSha": "2.0"
-      },
-      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/markdown_2.0.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/markdown/markdown_2.0.tar.gz"],
-      "target": "src/contrib/markdown_2.0.tar.gz",
-      "platform": "source",
-      "rversion": "*",
-      "directpkg": false,
-      "license": "MIT + file LICENSE",
-      "filesize": 21362,
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "",
-      "sysreqs_packages": {}
-    },
-    {
-      "ref": "prettydoc",
-      "package": "prettydoc",
-      "version": "0.4.1",
-      "type": "standard",
-      "direct": false,
-      "binary": false,
-      "dependencies": ["rmarkdown"],
-      "deps": [
-        {
-          "ref": "KernSmooth",
-          "type": "suggests",
-          "package": "KernSmooth",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "knitr",
-          "type": "suggests",
-          "package": "knitr",
-          "op": "",
-          "version": ""
-        },
-        {
-          "ref": "rmarkdown",
-          "type": "imports",
-          "package": "rmarkdown",
-          "op": ">=",
-          "version": "1.17"
-        }
-      ],
-      "vignettes": false,
-      "needscompilation": false,
-      "metadata": {
-        "RemoteType": "standard",
-        "RemotePkgRef": "prettydoc",
-        "RemoteRef": "prettydoc",
-        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
-        "RemotePkgPlatform": "source",
-        "RemoteSha": "0.4.1"
-      },
-      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/prettydoc_0.4.1.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/prettydoc/prettydoc_0.4.1.tar.gz"],
-      "target": "src/contrib/prettydoc_0.4.1.tar.gz",
-      "platform": "source",
-      "rversion": "*",
-      "directpkg": false,
-      "license": "Apache License (>= 2.0)",
-      "sha256": "1094a69b026238d149435472b4f41c75151c7370a1be6c6332147c88ad4c4829",
-      "filesize": 984901,
-      "dep_types": ["Depends", "Imports", "LinkingTo"],
-      "params": [],
-      "install_args": [],
-      "repotype": "cran",
-      "sysreqs": "pandoc (>= 1.12.3)",
-      "sysreqs_packages": [
-        {
-          "sysreq": "pandoc",
-          "packages": ["pandoc"],
-          "pre_install": {},
-          "post_install": {}
-        }
-      ]
-    },
-    {
       "ref": "ade4",
       "package": "ade4",
       "version": "1.7-24",
@@ -30676,6 +29992,585 @@
       "repotype": "cran",
       "sysreqs": "",
       "sysreqs_packages": {}
+    },
+    {
+      "ref": "commonmark",
+      "package": "commonmark",
+      "version": "2.0.0",
+      "type": "standard",
+      "direct": false,
+      "binary": false,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "curl",
+          "type": "suggests",
+          "package": "curl",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "testthat",
+          "type": "suggests",
+          "package": "testthat",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "xml2",
+          "type": "suggests",
+          "package": "xml2",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "standard",
+        "RemotePkgRef": "commonmark",
+        "RemoteRef": "commonmark",
+        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
+        "RemotePkgPlatform": "source",
+        "RemoteSha": "2.0.0"
+      },
+      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/commonmark_2.0.0.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/commonmark/commonmark_2.0.0.tar.gz"],
+      "target": "src/contrib/commonmark_2.0.0.tar.gz",
+      "platform": "source",
+      "rversion": "*",
+      "directpkg": false,
+      "license": "BSD_2_clause + file LICENSE",
+      "sha256": "7f47d7f9f4ff5d1e2a73a69f6e233d2ddbafae97944ddf664a6000aa94936904",
+      "filesize": 147234,
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": "",
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "doParallel",
+      "package": "doParallel",
+      "version": "1.0.17",
+      "type": "standard",
+      "direct": false,
+      "binary": false,
+      "dependencies": ["foreach", "iterators"],
+      "deps": [
+        {
+          "ref": "caret",
+          "type": "suggests",
+          "package": "caret",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "compiler",
+          "type": "enhances",
+          "package": "compiler",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "foreach",
+          "type": "depends",
+          "package": "foreach",
+          "op": ">=",
+          "version": "1.2.0"
+        },
+        {
+          "ref": "iterators",
+          "type": "depends",
+          "package": "iterators",
+          "op": ">=",
+          "version": "1.0.0"
+        },
+        {
+          "ref": "mlbench",
+          "type": "suggests",
+          "package": "mlbench",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "parallel",
+          "type": "depends",
+          "package": "parallel",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.14.0"
+        },
+        {
+          "ref": "rpart",
+          "type": "suggests",
+          "package": "rpart",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "RUnit",
+          "type": "suggests",
+          "package": "RUnit",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "depends",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "standard",
+        "RemotePkgRef": "doParallel",
+        "RemoteRef": "doParallel",
+        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
+        "RemotePkgPlatform": "source",
+        "RemoteSha": "1.0.17"
+      },
+      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/doParallel_1.0.17.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/doParallel/doParallel_1.0.17.tar.gz"],
+      "target": "src/contrib/doParallel_1.0.17.tar.gz",
+      "platform": "source",
+      "rversion": "*",
+      "directpkg": false,
+      "license": "GPL-2",
+      "sha256": "b96a25ad105a654d70c7b4ca27290dc9967bc47f4668b2763927a886b178abd7",
+      "filesize": 164254,
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": "",
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "foreach",
+      "package": "foreach",
+      "version": "1.5.2",
+      "type": "standard",
+      "direct": false,
+      "binary": false,
+      "dependencies": ["codetools", "iterators"],
+      "deps": [
+        {
+          "ref": "codetools",
+          "type": "imports",
+          "package": "codetools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "doMC",
+          "type": "suggests",
+          "package": "doMC",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "doParallel",
+          "type": "suggests",
+          "package": "doParallel",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "iterators",
+          "type": "imports",
+          "package": "iterators",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "knitr",
+          "type": "suggests",
+          "package": "knitr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.5.0"
+        },
+        {
+          "ref": "randomForest",
+          "type": "suggests",
+          "package": "randomForest",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rmarkdown",
+          "type": "suggests",
+          "package": "rmarkdown",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "testthat",
+          "type": "suggests",
+          "package": "testthat",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "standard",
+        "RemotePkgRef": "foreach",
+        "RemoteRef": "foreach",
+        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
+        "RemotePkgPlatform": "source",
+        "RemoteSha": "1.5.2"
+      },
+      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/foreach_1.5.2.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/foreach/foreach_1.5.2.tar.gz"],
+      "target": "src/contrib/foreach_1.5.2.tar.gz",
+      "platform": "source",
+      "rversion": "*",
+      "directpkg": false,
+      "license": "Apache License (== 2.0)",
+      "sha256": "56338d8753f9f68f262cf532fd8a6d0fe25a71a2ff0107f3ce378feb926bafe4",
+      "filesize": 89758,
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": "",
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "iterators",
+      "package": "iterators",
+      "version": "1.0.14",
+      "type": "standard",
+      "direct": false,
+      "binary": false,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "foreach",
+          "type": "suggests",
+          "package": "foreach",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.5.0"
+        },
+        {
+          "ref": "RUnit",
+          "type": "suggests",
+          "package": "RUnit",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "depends",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "standard",
+        "RemotePkgRef": "iterators",
+        "RemoteRef": "iterators",
+        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
+        "RemotePkgPlatform": "source",
+        "RemoteSha": "1.0.14"
+      },
+      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/iterators_1.0.14.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/iterators/iterators_1.0.14.tar.gz"],
+      "target": "src/contrib/iterators_1.0.14.tar.gz",
+      "platform": "source",
+      "rversion": "*",
+      "directpkg": false,
+      "license": "Apache License (== 2.0)",
+      "sha256": "cef3075a0930e1408c764e4da56bbadd4f7d14315809df8f38dd51f80ccc677b",
+      "filesize": 300266,
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": "",
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "litedown",
+      "package": "litedown",
+      "version": "0.10",
+      "type": "standard",
+      "direct": false,
+      "binary": false,
+      "dependencies": ["commonmark", "xfun"],
+      "deps": [
+        {
+          "ref": "commonmark",
+          "type": "imports",
+          "package": "commonmark",
+          "op": ">=",
+          "version": "2.0.0"
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.2.0"
+        },
+        {
+          "ref": "rbibutils",
+          "type": "suggests",
+          "package": "rbibutils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rstudioapi",
+          "type": "suggests",
+          "package": "rstudioapi",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "testit",
+          "type": "suggests",
+          "package": "testit",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "tinyimg",
+          "type": "suggests",
+          "package": "tinyimg",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "tinytex",
+          "type": "suggests",
+          "package": "tinytex",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "xfun",
+          "type": "imports",
+          "package": "xfun",
+          "op": ">=",
+          "version": "0.55"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "standard",
+        "RemotePkgRef": "litedown",
+        "RemoteRef": "litedown",
+        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
+        "RemotePkgPlatform": "source",
+        "RemoteSha": "0.10"
+      },
+      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/litedown_0.10.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/litedown/litedown_0.10.tar.gz"],
+      "target": "src/contrib/litedown_0.10.tar.gz",
+      "platform": "source",
+      "rversion": "*",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "filesize": 302411,
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": "",
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "markdown",
+      "package": "markdown",
+      "version": "2.0",
+      "type": "standard",
+      "direct": false,
+      "binary": false,
+      "dependencies": ["litedown", "xfun"],
+      "deps": [
+        {
+          "ref": "knitr",
+          "type": "suggests",
+          "package": "knitr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "litedown",
+          "type": "imports",
+          "package": "litedown",
+          "op": ">=",
+          "version": "0.6"
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.11.1"
+        },
+        {
+          "ref": "RCurl",
+          "type": "suggests",
+          "package": "RCurl",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rmarkdown",
+          "type": "suggests",
+          "package": "rmarkdown",
+          "op": ">=",
+          "version": "2.18"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "xfun",
+          "type": "imports",
+          "package": "xfun",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "yaml",
+          "type": "suggests",
+          "package": "yaml",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "standard",
+        "RemotePkgRef": "markdown",
+        "RemoteRef": "markdown",
+        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
+        "RemotePkgPlatform": "source",
+        "RemoteSha": "2.0"
+      },
+      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/markdown_2.0.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/markdown/markdown_2.0.tar.gz"],
+      "target": "src/contrib/markdown_2.0.tar.gz",
+      "platform": "source",
+      "rversion": "*",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "filesize": 21362,
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": "",
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "prettydoc",
+      "package": "prettydoc",
+      "version": "0.4.1",
+      "type": "standard",
+      "direct": false,
+      "binary": false,
+      "dependencies": ["rmarkdown"],
+      "deps": [
+        {
+          "ref": "KernSmooth",
+          "type": "suggests",
+          "package": "KernSmooth",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "knitr",
+          "type": "suggests",
+          "package": "knitr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rmarkdown",
+          "type": "imports",
+          "package": "rmarkdown",
+          "op": ">=",
+          "version": "1.17"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "standard",
+        "RemotePkgRef": "prettydoc",
+        "RemoteRef": "prettydoc",
+        "RemoteRepos": "https://packagemanager.posit.co/cran/2026-07-29",
+        "RemotePkgPlatform": "source",
+        "RemoteSha": "0.4.1"
+      },
+      "sources": ["https://packagemanager.posit.co/cran/2026-07-29/src/contrib/prettydoc_0.4.1.tar.gz", "https://packagemanager.posit.co/cran/2026-07-29/src/contrib/Archive/prettydoc/prettydoc_0.4.1.tar.gz"],
+      "target": "src/contrib/prettydoc_0.4.1.tar.gz",
+      "platform": "source",
+      "rversion": "*",
+      "directpkg": false,
+      "license": "Apache License (>= 2.0)",
+      "sha256": "1094a69b026238d149435472b4f41c75151c7370a1be6c6332147c88ad4c4829",
+      "filesize": 984901,
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": "pandoc (>= 1.12.3)",
+      "sysreqs_packages": [
+        {
+          "sysreq": "pandoc",
+          "packages": ["pandoc"],
+          "pre_install": {},
+          "post_install": {}
+        }
+      ]
     },
     {
       "ref": "entropy",
@@ -35480,6 +35375,94 @@
       "install_args": [],
       "repotype": "cran",
       "sysreqs": "",
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/work/spatial-library/abind",
+      "package": "abind",
+      "version": "1.4-8",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "1.5.0"
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/work/spatial-library/abind",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.4-8"
+      },
+      "sources": [],
+      "target": "src/contrib/abind_1.4-8.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.0",
+      "built": "R 4.5.0; ; 2026-12-02 23:34:56 UTC; unix",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "sysreqs_packages": {}
+    },
+    {
+      "ref": "installed::/work/spatial-library/carData",
+      "package": "carData",
+      "version": "3.0-6",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.5.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::/work/spatial-library/carData",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "3.0-6"
+      },
+      "sources": [],
+      "target": "src/contrib/carData_3.0-6.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.0",
+      "built": "R 4.5.0; ; 2026-12-02 23:34:56 UTC; unix",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
       "sysreqs_packages": {}
     },
     {
