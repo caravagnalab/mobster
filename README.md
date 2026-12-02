@@ -3,7 +3,7 @@
 
 <!-- badges: start -->
 
-![check-master](https://github.com/caravagnalab/mobster/workflows/check-master/badge.svg?branch=master)
+[![Package CI](https://github.com/caravagnalab/mobster/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/mobster/actions/workflows/package-ci.yaml)
 ![check-development](https://github.com/caravagnalab/mobster/workflows/check-development/badge.svg?branch=development)
 [![Lifecycle:
 stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://www.tidyverse.org/lifecycle/#stable)

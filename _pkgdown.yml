@@ -1,29 +1,30 @@
 url: https://caravagnalab.github.io/mobster/
 template:
   bootstrap: 5
-
 repo:
   url:
     home: https://github.com/caravagnalab/mobster/
     source: https://github.com/caravagnalab/mobster
     issue: https://github.com/caravagnalab/mobster/issues
     user: https://github.com/caravagnalab
-
 authors:
   Giulio Caravagna:
     href: https://sites.google.com/site/giuliocaravagna/
-
+  sidebar:
+    roles:
+    - aut
+    - cre
+    - ctb
 reference:
 - title: Available data
-  desc:  Data released with the package
+  desc: Data released with the package
   contents:
   - fit_example
   - LU4_lung_sample
   - LUFF76_lung_sample
   - cancer_genes_dnds
-
 - title: Fitting functions
-  desc:  Functions to cluster the data; density of a `mobster` fit and sampling functions.
+  desc: Functions to cluster the data; density of a `mobster` fit and sampling functions.
   contents:
   - mobster_fit
   - choose_clusters
@@ -33,16 +34,14 @@ reference:
   - rdbpmm
   - random_dataset
   - to_string
-
 - title: S3 functions
   desc: The `mobster` S3 object.
   contents:
   - print.dbpmm
   - summary.dbpmm
   - plot.dbpmm
-
 - title: Plotting functions
-  desc:  These functions can be used to plot data and `mobster` fits.
+  desc: These functions can be used to plot data and `mobster` fits.
   contents:
   - plot_NLL
   - plot_entropy
@@ -52,10 +51,8 @@ reference:
   - plot_latent_variables
   - plot_mixing_proportions
   - plot_model_selection
-
-
 - title: Bootstrap functions
-  desc:  Bootstrap functions for `mobster` fits, and plotting functions.
+  desc: Bootstrap functions for `mobster` fits, and plotting functions.
   contents:
   - mobster_bootstrap
   - bootstrapped_statistics
@@ -64,19 +61,55 @@ reference:
   - plot_bootstrap_mixing_proportions
   - plot_bootstrap_model_frequency
   - plot_bootstrap_tail
-
-
 - title: Extra features
-  desc:  Other analyses for `mobster` fits.
+  desc: Other analyses for `mobster` fits.
   contents:
   - dnds
   - evolutionary_parameters
   - get_clone_trees
   - load_vcf
+destination: docs
+footer:
+  structure:
+    left:
+    - lab_credit
+    right:
+    - built_with
+  components:
+    lab_credit: Developed by [Cancer Data Science Laboratory](https://www.caravagnalab.org/).
+home:
+  sidebar:
+    structure:
+    - lab_support
+    - links
+    - license
+    - citation
+    - authors
+    - lab_status
+    components:
+      lab_support:
+        title: Help & Support
+        text: '[![Help & Support](https://img.shields.io/badge/Help_%26_Support-Issues-155a76)](https://github.com/caravagnalab/mobster/issues)'
+      lab_status:
+        title: Development status
+        text: '[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 
 
+          [![pkgdown](https://github.com/caravagnalab/mobster/actions/workflows/pkgdown.yaml/badge.svg?branch=master)](https://github.com/caravagnalab/mobster/actions/workflows/pkgdown.yaml)
 
 
-
-
-
+          [![R CMD check](https://github.com/caravagnalab/mobster/actions/workflows/check-master.yml/badge.svg?branch=master)](https://github.com/caravagnalab/mobster/actions/workflows/check-master.yml)'
+navbar:
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+  components:
+    intro:
+      text: Get Started
+      href: articles/a1_introduction.html
+    news:
+      text: Changelog
+      href: news/index.html

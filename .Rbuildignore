@@ -10,3 +10,7 @@
 ^docs$
 
 ^pkgdown$
+^\.ci-library$
+^_ci-check$
+^_site$
+^\.ci-cache$

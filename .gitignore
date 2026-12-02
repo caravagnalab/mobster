@@ -39,3 +39,7 @@ cfg.R
 docs
 doc
 Meta
+.ci-library/
+.ci-cache/
+_ci-check/
+_site/
