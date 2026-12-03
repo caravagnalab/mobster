@@ -60,9 +60,10 @@ df = df %>%
 print(df %>% as_tibble)
 ```
 
-We first use `gganimate` to create a GIF of the simulated data.
+The bundled animation shows how the simulated VAF distribution changes over time.
+Run the example below to regenerate the GIF with `gganimate`.
 
-```{r, fig.width=5, fig.height=6, warning=F, message=F}
+```{r, fig.width=5, fig.height=6, eval=FALSE}
 ani = df %>%
   as_tibble()  %>%
   mutate(cloneid = paste0(cloneid)) %>%
@@ -82,18 +83,18 @@ ani = df %>%
   ggthemes::scale_fill_ptol() +
   mobster:::my_ggplot_theme() 
 
-frame_device <- if (Sys.info()[["sysname"]] == "Linux") {
-  list(device = "png", type = "cairo")
-} else {
-  list(device = "ragg_png")
-}
-
-do.call(gganimate::animate, c(
-  list(plot = ani, width = 480, height = 480, renderer = gganimate::magick_renderer()),
-  frame_device
-))
+gganimate::animate(
+  ani,
+  width = 480,
+  height = 480,
+  device = "ragg_png",
+  renderer = gganimate::magick_renderer()
+)
 ```
 
+```{r, echo=FALSE, out.width="480px", fig.alt="Animated histograms show the simulated variant allele frequencies over tumour doublings."}
+knitr::include_graphics("Example_tumour_simulation_files/figure-html/unnamed-chunk-2-1.gif")
+```
 
 The time units of the plot are _genome doublings_. We have simulate Poisson-distributed  *whole-genome sequencing* (WGS)  data at `120x` median depth, and perfect tumour purity (`100%`). These parameters affect the observable dynamics; here the subclone is visible after `t = 14` doublings, and sweeps completely at `t = 19`.
 
