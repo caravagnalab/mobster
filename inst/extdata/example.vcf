@@ -1,0 +1,8 @@
+##fileformat=VCFv4.2
+##contig=<ID=1,length=249250621>
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Total read depth">
+##INFO=<ID=NV,Number=1,Type=Integer,Description="Alternate allele read count">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	example
+1	10000	.	A	C	100	PASS	DP=80;NV=24	GT	0/1
+1	10010	.	G	T	100	PASS	DP=50;NV=8	GT	0/1

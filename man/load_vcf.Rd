@@ -31,12 +31,7 @@ is returned. This function does not filter any of the variants
 annotated in the input VCF file.
 }
 \examples{
-# Example VCF file in the https://github.com/openvax/varcode repository
-file = 'https://raw.githubusercontent.com/openvax/varcode/master/test/data/strelka-example.vcf'
-
-download.file(url = file, destfile = 'strelka-example.vcf')
-
-# We pretend that the number of variants is the gt_DP2 field, which is wrong
-# Anyway, this shows how you can load a VCF file.
-load_vcf(file = 'strelka-example.vcf', DP_column = 'gt_DP', NV_column = 'gt_DP2')
+# Bundled example with total and alternate read counts.
+file <- system.file("extdata", "example.vcf", package = "mobster")
+load_vcf(file)
 }
