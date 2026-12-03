@@ -85,6 +85,7 @@ ani = df %>%
   gganimate::animate(ani,
                    width = 480,
                    height = 480,
+                   device = "ragg_png",
                    renderer = gganimate::magick_renderer())
 ```
 
