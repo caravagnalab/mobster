@@ -59,7 +59,15 @@ load_vcf = function(file,
   info_tidy = vcfR::extract_info_tidy(vcf_file)
   genotype_tidy = vcfR::extract_gt_tidy(vcf_file, verbose = FALSE)
   
-  all_data = dplyr::full_join(info_tidy, genotype_tidy, by = 'Key')
+  key <- if ("VariantKey" %in% intersect(names(info_tidy), names(genotype_tidy))) {
+    "VariantKey"
+  } else {
+    "Key"
+  }
+  all_data <- dplyr::full_join(info_tidy, genotype_tidy, by = key)
+  if (key == "VariantKey" && !"Key" %in% names(all_data)) {
+    all_data <- dplyr::rename(all_data, Key = VariantKey)
+  }
   all_data = cbind(vcf_file@fix, all_data) %>% tibble::as_tibble()
   
   cn = colnames(all_data) 
