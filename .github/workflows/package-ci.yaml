@@ -2,10 +2,13 @@ name: Package CI
 
 on:
   push:
-    branches: [main, master]
-  pull_request:
-    branches: [main, master]
+    branches: ['codex/release-*']
   workflow_dispatch:
+    inputs:
+      candidate_run:
+        description: ID of the successful candidate run for this commit
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -16,6 +19,7 @@ concurrency:
 
 jobs:
   linux:
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     container: rocker/geospatial:4.5.0@sha256:590c9d5d29be446604e9edbd6ba75650d10f07e122057fa4289d20ab3cf00d92
     env:
@@ -29,11 +33,12 @@ jobs:
       - run: Rscript --vanilla .github/ci/run.R check
       - run: Rscript --vanilla .github/ci/run.R site
       - uses: actions/upload-pages-artifact@v4
-        if: github.event_name != 'pull_request'
         with:
           path: _site
+          retention-days: 7
 
   native:
+    if: github.event_name == 'push'
     strategy:
       fail-fast: false
       matrix:
@@ -55,15 +60,42 @@ jobs:
       - run: Rscript --vanilla .github/ci/run.R check
 
   deploy:
-    needs: [linux, native]
-    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    if: github.event_name == 'workflow_dispatch' && github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     permissions:
+      actions: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Verify the candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE_RUN: ${{ inputs.candidate_run }}
+        run: |
+          [[ "$CANDIDATE_RUN" =~ ^[0-9]+$ ]]
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$CANDIDATE_RUN"
+          gh api "$endpoint" | jq -e --arg sha "$GITHUB_SHA" '
+            .head_sha == $sha and .conclusion == "success" and
+            .event == "push" and .path == ".github/workflows/package-ci.yaml" and
+            (.head_branch | startswith("codex/release-"))
+          ' >/dev/null
+          gh api "$endpoint/jobs" | jq -e '
+            .jobs | map(select(.conclusion == "success") | .name) as $ok |
+            (["linux", "native (macos-latest)", "native (windows-latest)"] - $ok) == []
+          ' >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: validated-pages
+          run-id: ${{ inputs.candidate_run }}
+          github-token: ${{ github.token }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: github-pages
+          path: validated-pages/artifact.tar
+          if-no-files-found: error
       - uses: actions/deploy-pages@v4
         id: deployment

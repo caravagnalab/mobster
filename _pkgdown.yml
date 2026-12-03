@@ -95,7 +95,7 @@ home:
         text: '[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 
 
-          [![pkgdown](https://github.com/caravagnalab/mobster/actions/workflows/pkgdown.yaml/badge.svg?branch=master)](https://github.com/caravagnalab/mobster/actions/workflows/pkgdown.yaml)
+          [![pkgdown](https://img.shields.io/github/actions/workflow/status/caravagnalab/mobster/package-ci.yaml?branch=master&label=pkgdown)](https://github.com/caravagnalab/mobster/actions/workflows/package-ci.yaml)
 
 
           [![R CMD check](https://github.com/caravagnalab/mobster/actions/workflows/check-master.yml/badge.svg?branch=master)](https://github.com/caravagnalab/mobster/actions/workflows/check-master.yml)'
