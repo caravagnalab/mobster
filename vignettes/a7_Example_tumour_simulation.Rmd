@@ -82,11 +82,16 @@ ani = df %>%
   ggthemes::scale_fill_ptol() +
   mobster:::my_ggplot_theme() 
 
-  gganimate::animate(ani,
-                   width = 480,
-                   height = 480,
-                   device = "ragg_png",
-                   renderer = gganimate::magick_renderer())
+frame_device <- if (Sys.info()[["sysname"]] == "Linux") {
+  list(device = "png", type = "cairo")
+} else {
+  list(device = "ragg_png")
+}
+
+do.call(gganimate::animate, c(
+  list(plot = ani, width = 480, height = 480, renderer = gganimate::magick_renderer()),
+  frame_device
+))
 ```
 
 
