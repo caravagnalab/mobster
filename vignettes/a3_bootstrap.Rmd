@@ -57,14 +57,15 @@ cowplot::plot_grid(
 Now we can compute `n.resamples` nonparametric bootstraps using function `mobster_bootstrap`, passing parameters to the calls of `mobster_fit`. This function by defaults runs the fits in parallel (using a default percentage of the available cores); parallel computing capabilities are achieved using package [easypar](https://github.com/caravagn/easypar).
 
 ```{r, fig.width=9, fig.height=9, message=FALSE, warning=FALSE, eval=T}
-# The returned object contains also the list of bootstrap resamples, and the fits.
+# Run serially so the vignette can be built before the package is installed.
+old_options = options(easypar.parallel = FALSE)
 bootstrap_results = mobster_bootstrap(
   fit$best,
   bootstrap = 'nonparametric',
-  cores.ratio = 0, # can be increased
   n.resamples = 25,
   auto_setup = 'FAST' # forwarded to mobster_fit
   )
+options(old_options)
 ```
 The output object includes the bootstrap resamples, the fits and possible error returned by the runs.
 
